@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vimok Films | Cinema, Cinematography &amp; Film Production</title>
+<meta name="description" content="Vimok Films is an independent cinema and film-production studio specialising in cinematography, documentary, music videos, commercial films and visual storytelling.">
+<link rel="canonical" href="https://vimokfilms.dpdns.org/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vimok Films | Cinema, Cinematography &amp; Film Production">
+<meta property="og:description" content="Independent cinema and film-production studio specialising in cinematography, documentary, music videos, commercial films and visual storytelling.">
+<meta property="og:url" content="https://vimokfilms.dpdns.org/">
+<meta property="og:image" content="https://vimokfilms.dpdns.org/images/hero.jpg">
+<meta property="og:site_name" content="Vimok Films">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vimok Films | Cinema, Cinematography &amp; Film Production">
+<meta name="twitter:description" content="Independent cinema and film-production studio specialising in cinematography, documentary, music videos, commercial films and visual storytelling.">
+<meta name="twitter:image" content="https://vimokfilms.dpdns.org/images/hero.jpg">
+
+<!-- Fonts: fails gracefully to system serif/sans stacks defined in CSS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieCompany",
+  "name": "Vimok Films",
+  "url": "https://vimokfilms.dpdns.org/",
+  "description": "Vimok Films is an independent cinema and film-production studio specialising in cinematography, documentary, music videos, commercial films and visual storytelling.",
+  "email": "hello@vimokfilms.dpdns.org",
+  "sameAs": [
+    "https://instagram.com/",
+    "https://youtube.com/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Film grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Custom cursor (desktop only, progressively enhanced via JS) -->
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">VIMOK FILMS</a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#services">SERVICES</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="images/hero.jpg"
+        aria-hidden="true">
+        <source src="videos/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-fallback" style="background-image:url('images/hero.jpg');"></div>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal">INDEPENDENT FILM PRODUCTION</p>
+      <h1 class="hero-title">
+        <span class="reveal">VIMOK</span>
+        <span class="reveal">FILMS</span>
+      </h1>
+      <p class="hero-tags reveal">CINEMA&nbsp;/&nbsp;CINEMATOGRAPHY&nbsp;/&nbsp;VISUAL STORYTELLING</p>
+      <p class="hero-line reveal">&ldquo;We make images that stay with you.&rdquo;</p>
+      <a href="#work" class="btn btn-outline reveal">VIEW OUR WORK</a>
+    </div>
+
+    <div class="hero-corner" aria-hidden="true">INDEPENDENT FILM PRODUCTION</div>
+
+    <button class="scroll-indicator" id="scrollIndicator" aria-label="Scroll to next section">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">SCROLL</span>
+    </button>
+  </section>
+
+  <!-- ============ INTRODUCTION ============ -->
+  <section class="intro section" aria-labelledby="intro-heading">
+    <div class="container intro-grid">
+      <h2 id="intro-heading" class="display-heading reveal">WE MAKE<br>FILMS.</h2>
+      <div class="intro-copy reveal">
+        <p>Vimok Films is an independent film and visual production studio working across cinema, documentary, music video and commercial filmmaking.</p>
+        <p>We care about images, atmosphere, performance and the details that make a story feel real.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED WORK ============ -->
+  <section class="work section" id="work" aria-labelledby="work-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="work-heading" class="display-heading reveal">SELECTED WORK</h2>
+      </div>
+    </div>
+
+    <div class="work-list">
+
+      <article class="work-item reveal" data-title="THE LAST LIGHT" data-year="2026" data-type="Short Film">
+        <button class="work-trigger" data-target="project-01" aria-label="Open project: The Last Light, Short Film, 2026">
+          <span class="work-media">
+            <img src="images/work-01.jpg" alt="Still from The Last Light, a short film by Vimok Films" loading="eager">
+          </span>
+          <span class="work-meta">
+            <span class="work-index">01</span>
+            <span class="work-info">
+              <span class="work-title">THE LAST LIGHT</span>
+              <span class="work-sub">Short Film — 2026</span>
+            </span>
+          </span>
+        </button>
+      </article>
+
+      <article class="work-item reveal" data-title="UNTITLED" data-year="2026" data-type="Documentary">
+        <button class="work-trigger" data-target="project-02" aria-label="Open project: Untitled, Documentary, 2026">
+          <span class="work-media">
+            <img src="images/work-02.jpg" alt="Still from Untitled, a documentary by Vimok Films" loading="lazy">
+          </span>
+          <span class="work-meta">
+            <span class="work-index">02</span>
+            <span class="work-info">
+              <span class="work-title">UNTITLED</span>
+              <span class="work-sub">Documentary — 2026</span>
+            </span>
+          </span>
+        </button>
+      </article>
+
+      <article class="work-item reveal" data-title="PROJECT THREE" data-year="2026" data-type="Music Video">
+        <button class="work-trigger" data-target="project-03" aria-label="Open project: Project Three, Music Video, 2026">
+          <span class="work-media">
+            <img src="images/work-03.jpg" alt="Still from Project Three, a music video by Vimok Films" loading="lazy">
+          </span>
+          <span class="work-meta">
+            <span class="work-index">03</span>
+            <span class="work-info">
+              <span class="work-title">PROJECT THREE</span>
+              <span class="work-sub">Music Video — 2026</span>
+            </span>
+          </span>
+        </button>
+      </article>
+
+      <article class="work-item reveal" data-title="PROJECT FOUR" data-year="2026" data-type="Commercial">
+        <button class="work-trigger" data-target="project-04" aria-label="Open project: Project Four, Commercial, 2026">
+          <span class="work-media">
+            <img src="images/work-04.jpg" alt="Still from Project Four, a commercial film by Vimok Films" loading="lazy">
+          </span>
+          <span class="work-meta">
+            <span class="work-index">04</span>
+            <span class="work-info">
+              <span class="work-title">PROJECT FOUR</span>
+              <span class="work-sub">Commercial — 2026</span>
+            </span>
+          </span>
+        </button>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ PROJECT DETAIL OVERLAY ============ -->
+  <div class="project-overlay" id="projectOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
+    <button class="overlay-close" id="overlayClose" aria-label="Close project detail">
+      <span></span><span></span>
+    </button>
+    <div class="overlay-inner">
+      <p class="overlay-index" id="overlayIndex">01</p>
+      <h3 class="overlay-title" id="overlayTitle">THE LAST LIGHT</h3>
+      <p class="overlay-sub" id="overlaySub">Short Film — 2026</p>
+      <div class="overlay-media">
+        <img id="overlayImage" src="images/work-01.jpg" alt="">
+      </div>
+      <p class="overlay-note">Full credits and synopsis to be added.</p>
+    </div>
+  </div>
+
+  <!-- ============ SHOWREEL ============ -->
+  <section class="showreel section" aria-labelledby="showreel-heading">
+    <div class="container">
+      <h2 id="showreel-heading" class="display-heading reveal">SHOWREEL</h2>
+    </div>
+    <div class="showreel-frame reveal">
+      <video
+        id="showreelVideo"
+        class="showreel-video"
+        controls
+        muted
+        playsinline
+        preload="none"
+        poster="images/showreel-poster.jpg">
+        <source src="videos/showreel.mp4" type="video/mp4">
+        Your browser does not support embedded video.
+      </video>
+      <button class="showreel-play" id="showreelPlay" aria-label="Play showreel">
+        <span class="play-ring"></span>
+        <span class="play-triangle"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <h2 id="services-heading" class="display-heading reveal">WHAT WE DO</h2>
+
+      <div class="services-list">
+        <div class="service-row reveal">
+          <span class="service-name">CINEMATOGRAPHY</span>
+          <span class="service-desc">Camera, lighting and visual language for narrative and non-fiction work.</span>
+        </div>
+        <div class="service-row reveal">
+          <span class="service-name">FILM PRODUCTION</span>
+          <span class="service-desc">From concept and pre-production through production and post-production.</span>
+        </div>
+        <div class="service-row reveal">
+          <span class="service-name">DOCUMENTARY</span>
+          <span class="service-desc">Observational and human-centred documentary filmmaking.</span>
+        </div>
+        <div class="service-row reveal">
+          <span class="service-name">MUSIC VIDEOS</span>
+          <span class="service-desc">Visual concepts and cinematic music videos.</span>
+        </div>
+        <div class="service-row reveal">
+          <span class="service-name">COMMERCIAL FILMS</span>
+          <span class="service-desc">Story-driven films for brands and organisations.</span>
+        </div>
+        <div class="service-row reveal">
+          <span class="service-name">PHOTOGRAPHY</span>
+          <span class="service-desc">Production stills, portraits and visual campaigns.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about" aria-labelledby="about-heading">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="images/about.jpg" alt="On-set photograph representing the work of Vimok Films" loading="lazy">
+      </div>
+      <div class="about-copy reveal">
+        <h2 id="about-heading" class="display-heading">ABOUT<br>VIMOK FILMS</h2>
+        <p>Vimok Films is built around the belief that cinema begins with looking carefully.</p>
+        <p>We work with directors, cinematographers, artists, performers and organisations to develop visual stories with a strong sense of place, atmosphere and character.</p>
+        <p>We are interested in work that has something to say and images that serve the story.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CREW ============ -->
+  <section class="crew section" aria-labelledby="crew-heading">
+    <div class="container">
+      <h2 id="crew-heading" class="display-heading reveal">THE PEOPLE<br>BEHIND THE FRAME</h2>
+
+      <div class="crew-list">
+        <div class="crew-item reveal">
+          <div class="crew-photo" style="background-image:url('images/crew.jpg');"></div>
+          <p class="crew-name">NAME</p>
+          <p class="crew-role">Director / Cinematographer</p>
+        </div>
+        <div class="crew-item reveal">
+          <div class="crew-photo placeholder-photo"></div>
+          <p class="crew-name">NAME</p>
+          <p class="crew-role">Producer</p>
+        </div>
+        <div class="crew-item reveal">
+          <div class="crew-photo placeholder-photo"></div>
+          <p class="crew-name">NAME</p>
+          <p class="crew-role">Editor</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process section" aria-labelledby="process-heading">
+    <div class="container">
+      <h2 id="process-heading" class="display-heading reveal">HOW A FILM<br>GETS MADE</h2>
+
+      <ol class="process-list">
+        <li class="process-item reveal"><span class="process-index">01</span><span class="process-name">IDEA</span></li>
+        <li class="process-item reveal"><span class="process-index">02</span><span class="process-name">DEVELOPMENT</span></li>
+        <li class="process-item reveal"><span class="process-index">03</span><span class="process-name">PRE-PRODUCTION</span></li>
+        <li class="process-item reveal"><span class="process-index">04</span><span class="process-name">PRODUCTION</span></li>
+        <li class="process-item reveal"><span class="process-index">05</span><span class="process-name">POST-PRODUCTION</span></li>
+        <li class="process-item reveal"><span class="process-index">06</span><span class="process-name">RELEASE</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <h2 id="contact-heading" class="display-heading reveal">LET'S MAKE<br>SOMETHING.</h2>
+      <p class="contact-text reveal">For film, documentary, music video, commercial and visual production enquiries:</p>
+      <a href="mailto:hello@vimokfilms.dpdns.org" class="contact-email reveal">hello@vimokfilms.dpdns.org</a>
+
+      <div class="contact-social reveal">
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+        <a href="mailto:hello@vimokfilms.dpdns.org">EMAIL</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="footer-logo">VIMOK FILMS</p>
+      <p class="footer-tagline">Cinema / Cinematography / Visual Storytelling</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#services">SERVICES</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="footer-meta">
+      <p>&copy; 2026 Vimok Films</p>
+      <p class="footer-note">Made for cinema.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
